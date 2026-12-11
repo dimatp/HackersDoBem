@@ -1,8 +1,8 @@
 # THDB — Relatório de Incidente Forense
 
-[![Publicar documentação](https://github.com/dimatp/THDB/actions/workflows/deploy.yml/badge.svg)](https://github.com/dimatp/THDB/actions/workflows/deploy.yml)
-[![MkDocs Material](https://img.shields.io/badge/docs-MkDocs%20Material-teal)](https://dimatp.github.io/THDB/)
-[![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-blue)](https://dimatp.github.io/THDB/)
+[![Publicar documentação](https://github.com/dimatp/THDB-2/actions/workflows/deploy.yml/badge.svg)](https://github.com/dimatp/THDB-2/actions/workflows/deploy.yml)
+[![MkDocs Material](https://img.shields.io/badge/docs-MkDocs%20Material-teal)](https://dimatp.github.io/THDB-2/)
+[![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-blue)](https://dimatp.github.io/THDB-2/)
 [![Licença](https://img.shields.io/badge/uso-educacional-green)](#)
 
 > Estudo de caso completo de resposta a incidente e forense digital, cobrindo análise de tráfego de rede com Zeek e análise de disco com Autopsy.
