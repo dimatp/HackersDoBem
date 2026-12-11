@@ -1,6 +1,6 @@
 site_name: THDB — Treinamento Hackers do Bem - Relatório de Incidente Forense
 site_description: >
-  Estudo de caso completo de resposta a incidente e forense digital,
+  Este é um Estudo de caso completo de resposta a incidente e forense digital,
   cobrindo análise de tráfego de rede com Zeek e análise de disco com Autopsy.
 site_author: Timóteo Dima Pereira
 site_url: https://dimatp.github.io/THDB-2/
