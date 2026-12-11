@@ -3,8 +3,8 @@ site_description: >
   Este é um Estudo de caso completo de resposta a incidente e forense digital,
   cobrindo análise de tráfego de rede com Zeek e análise de disco com Autopsy.
 site_author: Timóteo Dima Pereira
-site_url: https://dimatp.github.io/THDB/
-repo_url: https://github.com/dimatp/THDB
+site_url: https://dimatp.github.io/HackersDoBem/
+repo_url: https://github.com/dimatp/HackersDoBem
 repo_name: dimatp/THDB
 edit_uri: edit/main/docs/
 
