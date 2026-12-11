@@ -11,7 +11,7 @@
 
 ## 📖 Documentação completa
 
-**[dimatp.github.io/THDB-2](https://dimatp.github.io/THDB/)**
+**[dimatp.github.io/THDB-2](https://dimatp.github.io/THDB-2/)**
 
 O site contém todas as análises com explicações didáticas, comandos comentados, interpretação dos resultados e referências técnicas — pensado para quem está iniciando em CTI e forense digital.
 
