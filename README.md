@@ -1,8 +1,8 @@
-# THDB — Relatório de Incidente Forense
+# HackersDoBem — Relatório de Incidente Forense
 
-[![Publicar documentação](https://github.com/dimatp/THDB/actions/workflows/deploy.yml/badge.svg)](https://github.com/dimatp/THDB/actions/workflows/deploy.yml)
-[![MkDocs Material](https://img.shields.io/badge/docs-MkDocs%20Material-teal)](https://dimatp.github.io/THDB/)
-[![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-blue)](https://dimatp.github.io/THDB/)
+[![Publicar documentação](https://github.com/dimatp/HackersDoBem/actions/workflows/deploy.yml/badge.svg)](https://github.com/dimatp/HackersDoBem/actions/workflows/deploy.yml)
+[![MkDocs Material](<https://img.shields.io/badge/docs-MkDocs%20Material-teal>)](https://dimatp.github.io/HackersDoBem/)
+[![GitHub Pages](<https://img.shields.io/badge/site-GitHub%20Pages-blue>)](https://dimatp.github.io/HackersDoBem/)
 [![Licença](https://img.shields.io/badge/uso-educacional-green)](#)
 
 > Estudo de caso completo de resposta a incidente e forense digital, cobrindo análise de tráfego de rede com Zeek e análise de disco com Autopsy.
@@ -11,7 +11,7 @@
 
 ## 📖 Documentação completa
 
-**[dimatp.github.io/THDB](https://dimatp.github.io/THDB/)**
+**[dimatp.github.io/HackersDoBem](https://dimatp.github.io/HackersDoBem/)**
 
 O site contém todas as análises com explicações didáticas, comandos comentados, interpretação dos resultados e referências técnicas — pensado para quem está iniciando em CTI e forense digital.
 
@@ -20,6 +20,7 @@ O site contém todas as análises com explicações didáticas, comandos comenta
 ## O que este projeto cobre
 
 ### Parte 1 — Análise de Rede com Zeek
+
 Análise de um PCAP capturado durante uma infecção real por **Emotet** (novembro de 2018). A evidência é proveniente do arquivo público [malware-traffic-analysis.net](https://www.malware-traffic-analysis.net/) (CTF 2018).
 
 - Identificação do host comprometido via `dhcp.log`
@@ -28,6 +29,7 @@ Análise de um PCAP capturado durante uma infecção real por **Emotet** (novemb
 - Relatório CTI com IoCs, mapeamento MITRE ATT&CK e Cyber Kill Chain
 
 ### Parte 2 — Análise Forense com Autopsy
+
 Perícia sobre uma imagem de disco apreendida pela Delegacia de Crimes Cibernéticos. A imagem é o dataset público [NIST CFREDS](https://cfreds.nist.gov/) — notebook Dell Latitude CPi, Windows 98, ~2004.
 
 - Verificação de integridade da imagem (hash MD5)
@@ -41,7 +43,7 @@ Perícia sobre uma imagem de disco apreendida pela Delegacia de Crimes Cibernét
 ## Estrutura do repositório
 
 ```
-THDB/
+HackersDoBem/
 ├── docs/                  ← fonte do site (Markdown)
 │   ├── contexto/          ← Emotet, Greg Schardt, visão geral do caso
 │   ├── ambiente/          ← configuração do lab (Zeek + Autopsy)
@@ -59,11 +61,11 @@ THDB/
 
 ## Ferramentas utilizadas
 
-| Ferramenta | Versão | Uso |
-|---|---|---|
-| Zeek | 6.0.4 | Análise de PCAP — `forenseLinux` |
-| Autopsy | 4.21.0 | Análise forense de disco — `forenseWin` |
-| MkDocs Material | 9.x | Documentação do projeto |
+| Ferramenta      | Versão | Uso                                         |
+| --------------- | ------- | ------------------------------------------- |
+| Zeek            | 6.0.4   | Análise de PCAP — `forenseLinux`        |
+| Autopsy         | 4.21.0  | Análise forense de disco — `forenseWin` |
+| MkDocs Material | 9.x     | Documentação do projeto                   |
 
 ---
 
@@ -80,6 +82,7 @@ mkdocs serve
 ## Aviso
 
 As evidências utilizadas neste projeto são dados públicos disponibilizados para fins educacionais:
+
 - PCAP: [malware-traffic-analysis.net](https://www.malware-traffic-analysis.net/) — créditos a Brad Duncan
 - Imagem de disco: [NIST CFREDS](https://cfreds.nist.gov/)
 
@@ -88,6 +91,7 @@ Todo o conteúdo é disponibilizado para fins educacionais.
 ---
 
 *por [@dimatp](https://github.com/dimatp)*- **Q7** Proprietário, conta, último desligamento e último logon
+
 - **Q8** Programas suspeitos e arquivos na lixeira
 - **Q9** Timeline das evidências
 - **Q10** Laudo pericial formal
@@ -97,7 +101,7 @@ Todo o conteúdo é disponibilizado para fins educacionais.
 ## Estrutura do Repositório
 
 ```
-THDB/
+HackersDoBem/
 ├── README.md                   ← este arquivo
 ├── parte1_zeek/
 │   ├── iocs_emotet.txt         ← IoCs exportados da análise de rede
@@ -115,12 +119,12 @@ THDB/
 
 ## Pré-requisitos
 
-| Componente | Versão utilizada | Observação |
-|-----------|-----------------|-----------|
-| Zeek | 6.0.4 | Instalado em `/opt/zeek/bin/` |
-| Autopsy | 4.21.0 | Windows 64-bit |
-| Java | 1.8.0_391 (64-bit) | Requisito do Autopsy |
-| p7zip-full | qualquer | Necessário se `unzip` não suportar AES-256 |
+| Componente | Versão utilizada  | Observação                                   |
+| ---------- | ------------------ | ---------------------------------------------- |
+| Zeek       | 6.0.4              | Instalado em `/opt/zeek/bin/`                |
+| Autopsy    | 4.21.0             | Windows 64-bit                                 |
+| Java       | 1.8.0_391 (64-bit) | Requisito do Autopsy                           |
+| p7zip-full | qualquer           | Necessário se `unzip` não suportar AES-256 |
 
 ---
 
@@ -160,6 +164,7 @@ whoami && id
 
 > **Problema comum:** `unsupported compression method 99` ao descompactar.
 > O InfoZip nativo não suporta AES-256. Solução:
+>
 > ```bash
 > sudo apt-get install p7zip-full -y
 > 7z x -Pinfected /opt/estudodecaso/*.zip -o~/analise_caso/
@@ -218,6 +223,7 @@ ls -lhS *.log
 ```
 
 > **Logs típicos de infecção via HTTP:**
+>
 > ```
 > conn.log       ← todas as conexões
 > http.log       ← requisições web
@@ -240,6 +246,7 @@ grep "^#fields" files.log
 ```
 
 > **Problema com PCAP em nanosegundos:**
+>
 > ```bash
 > capinfos *.pcap | grep "File type"
 > editcap -F pcap *.pcap pcap_convertido.pcap
@@ -258,9 +265,11 @@ grep "^#fields" dhcp.log   # confirmar nome do campo de IP nesta versão
 ```
 
 > **Resultado:**
+>
 > ```
 > 172.17.1.129    00:1e:67:4a:d7:5c
 > ```
+>
 > Prefixo OUI `00:1e:67` → **Intel** (NIC física ou virtualização não-VMware).
 
 ---
@@ -273,9 +282,11 @@ grep "^#fields" dhcp.log   # confirmar nome do campo de IP nesta versão
 ```
 
 > **Resultado:**
+>
 > ```
 > 172.17.1.129    00:1e:67:4a:d7:5c    Nalyvaiko-PC
 > ```
+>
 > Hostname com padrão de usuário (não gerenciado por TI) — indica possível BYOD.
 > Domínio corporativo `kyivartworks.com` identificado no `dhcp.log`.
 
@@ -295,15 +306,18 @@ grep "^#fields" dhcp.log   # confirmar nome do campo de IP nesta versão
 ```
 
 > **Resultado:**
+>
 > ```
 > http://ifcingenieria.cl/QpX8It/BIZ/Firmenkunden/    [application/msword]
 > ```
+>
 > - `ifcingenieria.cl` — site legítimo chileno comprometido como hospedeiro do dropper.
 > - Caminho `/QpX8It/` com aparência de ID aleatório — padrão de painel C2.
 > - `Firmenkunden` (alemão: "clientes corporativos") — isca de engenharia social direcionada.
 > - URL sem extensão `.doc` — arquivo servido dinamicamente, evita detecção por extensão.
 
 > **Se `resp_mime_types` retornar vazio (`-`):**
+>
 > ```bash
 > # Alternativa 1: buscar por extensão na URI
 > /opt/zeek/bin/zeek-cut host uri < http.log | grep -i "\.doc\|\.docx\|\.dot\b"
@@ -330,12 +344,15 @@ grep "^#fields" dhcp.log   # confirmar nome do campo de IP nesta versão
 ```
 
 > **Resultado:**
+>
 > ```
 > application/msword    2018_11Details_zur_Transaktion.doc    -    -
 > application/x-dosexec  6169583.exe                         -    -
 > text/ini   kyivartworks.com\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\gpt.ini   -   -
 > ```
+>
 > Hashes `-` por truncamento do PCAP. Os nomes são IoCs suficientes.
+>
 > - `.doc` em alemão ("Detalhes da Transação Nov 2018") — isca financeira.
 > - `6169583.exe` — payload de segundo estágio, nome numérico aleatório (padrão Emotet).
 > - `gpt.ini` via SMB → acesso ao GPO do AD `kyivartworks.com` (reconhecimento/lateral).
@@ -347,9 +364,11 @@ grep "^#fields" dhcp.log   # confirmar nome do campo de IP nesta versão
 ```
 
 > **Resultado:**
+>
 > ```
 > 1542056529.402998    I386    1542051170.000000    Windows 2000    WINDOWS_GUI    T
 > ```
+>
 > - Arquitetura I386 (32-bit) — compatibilidade máxima.
 > - `compile_ts: 1542051170` = **12/11/2018 ~19:32 UTC** — compilado ~1h30 antes da infecção.
 > - Subsistema `WINDOWS_GUI` — banker trojan sem janela de console.
@@ -437,35 +456,35 @@ EOF
 
 #### Tabela de IoCs para o Relatório
 
-| Tipo | Valor | Fonte | Confiança |
-|------|-------|-------|-----------|
-| IP vítima | 172.17.1.129 | dhcp.log | Alta |
-| MAC | 00:1e:67:4a:d7:5c | dhcp.log | Alta |
-| Hostname | Nalyvaiko-PC | dhcp.log | Alta |
-| Domínio AD | kyivartworks.com | dhcp/smb | Alta |
-| URL maliciosa | http://ifcingenieria.cl/QpX8It/BIZ/Firmenkunden/ | http.log | Alta |
-| Doc lure | 2018_11Details_zur_Transaktion.doc | files.log | Alta |
-| Payload | 6169583.exe (PE32 I386, comp. 12/11/2018) | files.log | Alta |
-| IP C2/spam | 108.177.98.108 | smtp.log | Alta |
-| IP C2/spam | 185.93.245.68 | smtp.log | Alta |
-| IP C2/spam | 41.204.202.10 | smtp.log | Alta |
-| IP C2/spam | 123.125.50.11 | smtp.log | Alta |
-| DC alvo | 172.17.1.2 (GPO kyivartworks.com) | smb_files.log | Alta |
-| TLS C2 | smtp.gmail.com / msmtp.bigticket.ae | x509.log | Média |
-| TLS C2 | *.qiye.163.com / cloud.q1whosting.com | x509.log | Média |
+| Tipo          | Valor                                            | Fonte         | Confiança |
+| ------------- | ------------------------------------------------ | ------------- | ---------- |
+| IP vítima    | 172.17.1.129                                     | dhcp.log      | Alta       |
+| MAC           | 00:1e:67:4a:d7:5c                                | dhcp.log      | Alta       |
+| Hostname      | Nalyvaiko-PC                                     | dhcp.log      | Alta       |
+| Domínio AD   | kyivartworks.com                                 | dhcp/smb      | Alta       |
+| URL maliciosa | http://ifcingenieria.cl/QpX8It/BIZ/Firmenkunden/ | http.log      | Alta       |
+| Doc lure      | 2018_11Details_zur_Transaktion.doc               | files.log     | Alta       |
+| Payload       | 6169583.exe (PE32 I386, comp. 12/11/2018)        | files.log     | Alta       |
+| IP C2/spam    | 108.177.98.108                                   | smtp.log      | Alta       |
+| IP C2/spam    | 185.93.245.68                                    | smtp.log      | Alta       |
+| IP C2/spam    | 41.204.202.10                                    | smtp.log      | Alta       |
+| IP C2/spam    | 123.125.50.11                                    | smtp.log      | Alta       |
+| DC alvo       | 172.17.1.2 (GPO kyivartworks.com)                | smb_files.log | Alta       |
+| TLS C2        | smtp.gmail.com / msmtp.bigticket.ae              | x509.log      | Média     |
+| TLS C2        | *.qiye.163.com / cloud.q1whosting.com            | x509.log      | Média     |
 
 #### Mapeamento MITRE ATT&CK
 
-| ID | Tática | Técnica | Evidência |
-|----|--------|---------|-----------|
-| T1566.001 | Initial Access | Phishing: Spearphishing Link | URL ifcingenieria.cl → http.log |
-| T1204.002 | Execution | User Execution: Malicious File | Abertura do .doc com macro |
-| T1059.005 | Execution | Command & Scripting: Visual Basic | Macro VBA no Word |
-| T1547.001 | Persistence | Registry Run Keys / Startup Folder | Comportamento padrão Emotet |
-| T1071.001 | C2 | Application Layer Protocol: Web | Conexões SMTP smtp.log |
-| T1021.002 | Lateral Movement | Remote Services: SMB/Admin Shares | SMB FILE_OPEN no GPO — smb_files.log |
-| T1078 | Defense Evasion | Valid Accounts | Emotet exfiltra credenciais locais |
-| T1568 | C2 | Dynamic Resolution | Múltiplos IPs/domínios SMTP |
+| ID        | Tática          | Técnica                           | Evidência                            |
+| --------- | ---------------- | ---------------------------------- | ------------------------------------- |
+| T1566.001 | Initial Access   | Phishing: Spearphishing Link       | URL ifcingenieria.cl → http.log      |
+| T1204.002 | Execution        | User Execution: Malicious File     | Abertura do .doc com macro            |
+| T1059.005 | Execution        | Command & Scripting: Visual Basic  | Macro VBA no Word                     |
+| T1547.001 | Persistence      | Registry Run Keys / Startup Folder | Comportamento padrão Emotet          |
+| T1071.001 | C2               | Application Layer Protocol: Web    | Conexões SMTP smtp.log               |
+| T1021.002 | Lateral Movement | Remote Services: SMB/Admin Shares  | SMB FILE_OPEN no GPO — smb_files.log |
+| T1078     | Defense Evasion  | Valid Accounts                     | Emotet exfiltra credenciais locais    |
+| T1568     | C2               | Dynamic Resolution                 | Múltiplos IPs/domínios SMTP         |
 
 > Referência: https://attack.mitre.org/groups/G0046/ (Mealybug — operador Emotet)
 
@@ -623,6 +642,7 @@ Alternativa:
 SOFTWARE → Microsoft → Windows NT → CurrentVersion
   Valor: RegisteredOwner
 ```
+
 > **Resultado:** `Greg Schardt`
 
 #### Q7b — Nome da Conta
@@ -838,23 +858,23 @@ Perito:           [nome] — Matrícula [número]
 
 ## Glossário
 
-| Sigla | Significado |
-|-------|------------|
-| AD | Active Directory |
-| C2 | Command and Control |
-| CTI | Cyber Threat Intelligence |
-| DHCP | Dynamic Host Configuration Protocol |
-| DLL | Dynamic-Link Library |
-| GPO | Group Policy Object |
-| IoC | Indicator of Compromise |
-| MAC | Media Access Control |
-| MIME | Multipurpose Internet Mail Extensions |
-| PCAP | Packet Capture |
-| PE | Portable Executable |
-| SMB | Server Message Block |
-| SMTP | Simple Mail Transfer Protocol |
-| TTP | Tactic, Technique and Procedure |
-| VBA | Visual Basic for Applications |
+| Sigla | Significado                           |
+| ----- | ------------------------------------- |
+| AD    | Active Directory                      |
+| C2    | Command and Control                   |
+| CTI   | Cyber Threat Intelligence             |
+| DHCP  | Dynamic Host Configuration Protocol   |
+| DLL   | Dynamic-Link Library                  |
+| GPO   | Group Policy Object                   |
+| IoC   | Indicator of Compromise               |
+| MAC   | Media Access Control                  |
+| MIME  | Multipurpose Internet Mail Extensions |
+| PCAP  | Packet Capture                        |
+| PE    | Portable Executable                   |
+| SMB   | Server Message Block                  |
+| SMTP  | Simple Mail Transfer Protocol         |
+| TTP   | Tactic, Technique and Procedure       |
+| VBA   | Visual Basic for Applications         |
 
 ---
 
@@ -862,40 +882,40 @@ Perito:           [nome] — Matrícula [número]
 
 ### Parte 1 — Zeek
 
-| # | Data | Ação | Resultado | Arquivo |
-|---|------|------|-----------|---------|
-| 1 | 11/06/2026 | Hash ZIP original | (registrar) | sessao_20260611.log |
-| 2 | 11/06/2026 | Hash PCAP extraído | (registrar) | sessao_20260611.log |
-| 3 | 11/06/2026 | Zeek processado | Zeek 6.0.4, logs gerados | — |
-| 4 | 11/06/2026 | Q1 — MAC | `00:1e:67:4a:d7:5c` | print_q1.png |
-| 5 | 11/06/2026 | Q2 — Hostname | `Nalyvaiko-PC` | print_q2.png |
-| 6 | 11/06/2026 | Q3 — URL Word doc | `http://ifcingenieria.cl/QpX8It/BIZ/Firmenkunden/` | print_q3.png |
-| 7 | 12/06/2026 | Q4 — Tipo de infecção | **Emotet** | print_q4.png |
-| 8 | 12/06/2026 | IoCs exportados | 4 IPs C2, 1 URL, 2 arquivos, 1 DC | iocs_emotet.txt |
-| 9 | — | Q5 — Relatório CTI | A redigir | relatorio_cti.pdf |
+| # | Data       | Ação                   | Resultado                                            | Arquivo             |
+| - | ---------- | ------------------------ | ---------------------------------------------------- | ------------------- |
+| 1 | 11/06/2026 | Hash ZIP original        | (registrar)                                          | sessao_20260611.log |
+| 2 | 11/06/2026 | Hash PCAP extraído      | (registrar)                                          | sessao_20260611.log |
+| 3 | 11/06/2026 | Zeek processado          | Zeek 6.0.4, logs gerados                             | —                  |
+| 4 | 11/06/2026 | Q1 — MAC                | `00:1e:67:4a:d7:5c`                                | print_q1.png        |
+| 5 | 11/06/2026 | Q2 — Hostname           | `Nalyvaiko-PC`                                     | print_q2.png        |
+| 6 | 11/06/2026 | Q3 — URL Word doc       | `http://ifcingenieria.cl/QpX8It/BIZ/Firmenkunden/` | print_q3.png        |
+| 7 | 12/06/2026 | Q4 — Tipo de infecção | **Emotet**                                     | print_q4.png        |
+| 8 | 12/06/2026 | IoCs exportados          | 4 IPs C2, 1 URL, 2 arquivos, 1 DC                    | iocs_emotet.txt     |
+| 9 | —         | Q5 — Relatório CTI     | A redigir                                            | relatorio_cti.pdf   |
 
 ### Parte 2 — Autopsy
 
-| # | Data | Ação | Resultado | Arquivo |
-|---|------|------|-----------|---------|
-| 1 | — | Download E02 concluído | Tamanho: — | — |
-| 2 | — | Hash MD5 verificado | ✅ bate com `aee4fcd9...` | print_hash.png |
-| 3 | — | Case Autopsy criado | C:\curso\case_schardt | — |
-| 4 | — | Ingestão concluída | Módulos: — | — |
-| 5 | — | Q6a — Integridade | — | print_q6a.png |
-| 6 | — | Q6b — SO | — | print_q6b.png |
-| 7 | — | Q7a — Proprietário | — | print_q7a.png |
-| 8 | — | Q7b — Nome conta | — | print_q7b.png |
-| 9 | — | Q7c — Desligamento | — | print_q7c.png |
-| 10 | — | Q7d — Último logon | — | print_q7d.png |
-| 11 | — | Q8a — Prog. suspeitos | — | print_q8a.png |
-| 12 | — | Q8b — Lixeira | — | print_q8b.png |
-| 13 | — | Web History exportado | 887 itens | web_history.csv |
-| 14 | — | Run Programs exportado | 81 entradas | run_programs.csv |
-| 15 | — | Shell Bags exportado | 51 entradas | shell_bags.csv |
-| 16 | — | USB Device Attached | 1 dispositivo | print_usb.png |
-| 17 | — | Q9 — Timeline exportada | — | timeline_schardt.csv |
-| 18 | — | Q10 — Laudo redigido | — | laudo_pericial.pdf |
+| #  | Data | Ação                   | Resultado                   | Arquivo              |
+| -- | ---- | ------------------------ | --------------------------- | -------------------- |
+| 1  | —   | Download E02 concluído  | Tamanho: —                 | —                   |
+| 2  | —   | Hash MD5 verificado      | ✅ bate com `aee4fcd9...` | print_hash.png       |
+| 3  | —   | Case Autopsy criado      | C:\curso\case_schardt       | —                   |
+| 4  | —   | Ingestão concluída     | Módulos: —                | —                   |
+| 5  | —   | Q6a — Integridade       | —                          | print_q6a.png        |
+| 6  | —   | Q6b — SO                | —                          | print_q6b.png        |
+| 7  | —   | Q7a — Proprietário     | —                          | print_q7a.png        |
+| 8  | —   | Q7b — Nome conta        | —                          | print_q7b.png        |
+| 9  | —   | Q7c — Desligamento      | —                          | print_q7c.png        |
+| 10 | —   | Q7d — Último logon     | —                          | print_q7d.png        |
+| 11 | —   | Q8a — Prog. suspeitos   | —                          | print_q8a.png        |
+| 12 | —   | Q8b — Lixeira           | —                          | print_q8b.png        |
+| 13 | —   | Web History exportado    | 887 itens                   | web_history.csv      |
+| 14 | —   | Run Programs exportado   | 81 entradas                 | run_programs.csv     |
+| 15 | —   | Shell Bags exportado     | 51 entradas                 | shell_bags.csv       |
+| 16 | —   | USB Device Attached      | 1 dispositivo               | print_usb.png        |
+| 17 | —   | Q9 — Timeline exportada | —                          | timeline_schardt.csv |
+| 18 | —   | Q10 — Laudo redigido    | —                          | laudo_pericial.pdf   |
 
 ---
 
