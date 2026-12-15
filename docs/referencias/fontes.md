@@ -32,4 +32,4 @@
 
 Este material foi desenvolvido como estudo de caso prático no contexto de formação em segurança da informação e forense digital. Todo o conteúdo é disponibilizado para fins educacionais.
 
-Contribuições são bem-vindas via [Issues e Pull Requests](https://github.com/dimatp/HackersDoBem/).
+Contribuições são bem-vindas via [Issues e Pull Requests](https://github.com/dimatp/HackersDoBem/issues)
